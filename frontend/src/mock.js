@@ -43,7 +43,7 @@ export const helicopters = [
     id: 3,
     name: "Robinson R66 Turbine",
     category: "Turismo",
-    price: "$1,200,000",
+    price: "$4.800 M COP",
     image: "https://images.unsplash.com/photo-1495554698253-681539e9ea84?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxoZWxpY29wdGVyfGVufDB8fHx8MTc1NTY2MDU3M3ww&ixlib=rb-4.1.0&q=85",
     specifications: {
       pasajeros: "5",
