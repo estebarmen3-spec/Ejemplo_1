@@ -24,7 +24,7 @@ export const helicopters = [
     id: 2,
     name: "Airbus H135 Corporate",
     category: "Corporativo",
-    price: "$6,200,000",
+    price: "$24.800 M COP",
     image: "https://images.unsplash.com/photo-1558597576-f1a962543f35?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBoZWxpY29wdGVyfGVufDB8fHx8MTc1NTY2MDU2Mnww&ixlib=rb-4.1.0&q=85",
     specifications: {
       pasajeros: "7",
