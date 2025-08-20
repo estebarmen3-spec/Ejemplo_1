@@ -102,7 +102,7 @@ export const Hero = () => {
                     <div className="flex justify-between items-center">
                       <div>
                         <div className="heading-3 text-white">Bell 429 Executive</div>
-                        <div className="body-small text-white/70">Desde $8.5M USD</div>
+                        <div className="body-small text-white/70">Desde $34.000 M COP</div>
                       </div>
                       <div className="text-[#00FFD1]">
                         <ArrowRight size={24} />
