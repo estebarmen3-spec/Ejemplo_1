@@ -5,7 +5,7 @@ export const helicopters = [
     id: 1,
     name: "Bell 429 Executive",
     category: "Ejecutivo",
-    price: "$8,500,000",
+    price: "$34.000 M COP",
     image: "https://images.unsplash.com/photo-1543861596-9a8035ab6cad?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBoZWxpY29wdGVyfGVufDB8fHx8MTc1NTY2MDU2Mnww&ixlib=rb-4.1.0&q=85",
     specifications: {
       pasajeros: "8",
