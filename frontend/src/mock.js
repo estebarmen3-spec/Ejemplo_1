@@ -62,7 +62,7 @@ export const helicopters = [
     id: 4,
     name: "Leonardo AW109 Grand New",
     category: "Lujo",
-    price: "$12,800,000",
+    price: "$51.200 M COP",
     image: "https://images.unsplash.com/photo-1563561686990-f0ef5b3e0b7c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHw0fHxoZWxpY29wdGVyfGVufDB8fHx8MTc1NTY2MDU3M3ww&ixlib=rb-4.1.0&q=85",
     specifications: {
       pasajeros: "8",
